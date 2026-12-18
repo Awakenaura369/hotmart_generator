@@ -4,7 +4,7 @@ Customize these settings to match your preferences
 """
 
 # Groq API Settings
-GROQ_MODEL = "llama-3.3-70b-versatile"  # Options: llama-3.3-70b-versatile, mixtral-8x7b-32768, etc.
+GROQ_MODEL = "openai/gpt-oss-120b"  # Options: openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b, etc.
 GROQ_TEMPERATURE = 0.8  # Range: 0.0 (conservative) to 1.0 (creative)
 GROQ_MAX_TOKENS = 1500
 
