@@ -16,7 +16,7 @@ class HotmartSocialMediaGenerator:
     def __init__(self, groq_api_key):
         """Initialize the generator with Groq API key"""
         self.client = Groq(api_key=groq_api_key)
-        self.model = "llama-3.3-70b-versatile"
+        self.model = "openai/gpt-oss-120b"
     
     def extract_product_info(self, url):
         """Extract product information from Hotmart page"""
